@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain_openai
+selenium
+webdriver-manager
+python-dotenv
+beautifulsoup4
+pytest
+duckduckgo-search
